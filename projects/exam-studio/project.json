@@ -1,0 +1,50 @@
+{
+  "id": "exam-studio",
+  "order": 7,
+  "title": "Exam Studio",
+  "summary": "Make practice exams more useful for reviewing mistakes over time.",
+  "category": "Business applications & analytics",
+  "tools": [
+    "Streamlit",
+    "Application development",
+    "AI-assisted learning"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Make practice exams more useful for reviewing mistakes over time."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Extended an existing application with saved exam attempts and personal reflections. The work required understanding the codebase and organizing extensive study material."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The completed extension lets users save exam attempts and revisit them with personal reflections on mistakes and correct solutions. This turns separate practice sessions into a record of difficult topics that users can draw on when planning their revision."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "The case showed that extending an existing application requires understanding both its code and the learning process it supports. Saving attempts and reflections adds continuity to practice, but useful revision still depends on accurate questions and thoughtful review. The added features do not by themselves establish improved exam performance."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "ExamStudio",
+      "path": "assets/01_ExamStudio.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [
+    {
+      "label": "Open live app",
+      "url": "https://exam-studio-mzd43a9ewnanty6u5p3b5w.streamlit.app/"
+    },
+    {
+      "label": "View source",
+      "url": "https://github.com/Anna-0103/Exam-Studio"
+    }
+  ],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

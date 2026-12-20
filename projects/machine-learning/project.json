@@ -1,0 +1,46 @@
+{
+  "id": "machine-learning",
+  "order": 6,
+  "title": "Counting, detecting and predicting",
+  "summary": "Explore automated counting, shelf-gap detection and hotel-cancellation prediction.",
+  "category": "Business applications & analytics",
+  "tools": [
+    "Computer vision",
+    "Orange",
+    "Python"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Explore automated counting, shelf-gap detection and hotel-cancellation prediction."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Compared an LLM, an image-processing script and CountThings for sheep counting; compared Gemini and Roboflow shelf detections; and compared predictive models using Orange."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The sheep-counting comparison supported choosing a manually reviewed count over an unchecked automated estimate. The shelf-detection comparison highlighted areas for staff inspection, rather than confirmed missing-stock quantities. The hotel-cancellation analysis compared predictive models and produced predictions to help identify bookings at risk of cancellation."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "Across all three tasks, the useful outcome was decision support rather than a fully automated answer. Counting and detection require checks against the original images, while cancellation predictions require evaluation against known outcomes. Model choice should follow the task and evidence of accuracy; human review and prediction uncertainty remain part of the decision."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "06 AI ML Hand-in Webpage",
+      "path": "assets/01_06_AI_ML_Hand-in_Webpage.pdf",
+      "preview": "assets/preview-01.png"
+    },
+    {
+      "label": "ML Hand-in",
+      "path": "assets/02_ML_Hand-in.pdf",
+      "preview": "assets/preview-02.png"
+    }
+  ],
+  "links": [],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

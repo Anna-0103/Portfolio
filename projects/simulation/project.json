@@ -1,0 +1,54 @@
+{
+  "id": "simulation",
+  "order": 14,
+  "title": "Interview simulation",
+  "summary": "Explore interview practice through an AI simulation.",
+  "category": "Business applications & analytics",
+  "tools": [
+    "Streamlit",
+    "Simulation",
+    "AI interaction"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Explore interview practice through an AI simulation."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Submitted a live web simulator, a separate project-based local simulator repository and interview transcripts."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The project produced a live interview simulator and a separate project-based local version, with transcripts showing how the simulated conversations unfolded. These outputs provide examples of using AI as an interactive practice partner rather than only as a tool for generating written answers."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "The case explored how an interactive AI application and a project-based local setup can support simulated interview practice. The transcripts help examine the resulting conversations, but the quality of a simulation should be judged against the intended interview situation. Demonstrating a working interaction does not establish improved performance in a real interview."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Interview Transcripts",
+      "path": "assets/01_Interview Transcripts.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [
+    {
+      "label": "View source",
+      "url": "https://github.com/Anna-0103/Interview-Simulator"
+    },
+    {
+      "label": "Open live app",
+      "url": "https://interview-simulator-n3rcuxhjpwxhbm2ncjf5m4.streamlit.app/"
+    },
+    {
+      "label": "View local simulator source",
+      "url": "https://github.com/Anna-0103/Interview-Simulator-Local"
+    }
+  ],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

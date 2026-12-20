@@ -1,0 +1,50 @@
+{
+  "id": "student-budget",
+  "order": 15,
+  "title": "Student Budget",
+  "summary": "Help students turn income and expense information into understandable budgeting decisions.",
+  "category": "Business applications & analytics",
+  "tools": [
+    "Streamlit",
+    "Python",
+    "Gemini API"
+  ],
+  "status": "Completed application",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Help students turn income and expense information into understandable budgeting decisions."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Built a Python and Streamlit budgeting application with transaction entry, editing and deletion, monthly savings goals, and single-month or cross-month views. Financial calculations are handled in Python, while an optional Gemini assistant explains the selected budget and supports follow-up questions. CSV import/export and browser storage support backup and continued use."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The completed Student Budget app gives students a clear view of their recorded finances and progress toward savings goals. Transaction management, CSV transfer and browser storage make the budget usable beyond a single session. Optional AI explanations and chat provide a way to explore what the calculated figures mean for spending decisions."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "The case showed how calculated financial information, accessible explanations and continued access to saved data can work together in a practical application. Keeping calculations separate from AI responses makes the figures easier to check, while opt-in controls give users a choice about AI data sharing. The budget depends on the transactions entered, and AI suggestions still require judgment rather than being treated as verified financial advice."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Original project brief (background)",
+      "path": "assets/01_Self-defined Case_Description of Idea.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [
+    {
+      "label": "View source",
+      "url": "https://github.com/Anna-0103/Student-Budget"
+    },
+    {
+      "label": "Open live app",
+      "url": "https://student-budget-ybs8hxdnmyuvhguhf8plrr.streamlit.app/"
+    }
+  ],
+  "evidence_note": "Application status confirmed by the author. Feature descriptions were checked against the public Student Budget repository documentation; this portfolio review did not run end-to-end feature tests or live Gemini requests. The downloaded hand-in is the original project description and is retained as background, rather than a description of the current completion status."
+}

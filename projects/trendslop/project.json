@@ -1,0 +1,41 @@
+{
+  "id": "trendslop",
+  "order": 12,
+  "title": "Context sensitivity in business advice",
+  "summary": "Test whether AI keeps recommending fashionable practices when business facts favor an alternative.",
+  "category": "Research",
+  "tools": [
+    "Gemini API",
+    "Management accounting",
+    "Replication"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Test whether AI keeps recommending fashionable practices when business facts favor an alternative."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Collected 300 responses across strategic choices and a budgeting-versus-rolling-forecasting extension, with baseline, concise-context and rich-context conditions."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The model initially preferred the management practices treated as fashionable in the experiment, but changed its recommendations when the supplied business facts favored an alternative. This also held in the budgeting-versus-rolling-forecasting extension. The selected cases therefore showed a default preference rather than persistent advice that ignored the situation."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "The case showed why generic AI advice should be tested against concrete business conditions, rather than accepted because it sounds current or persuasive. In these scenarios, relevant context mattered more than the model's initial preference. The fictional cases and AI-assisted evaluation limit how far that finding can be generalized to real management decisions."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Trendslop Report",
+      "path": "assets/01_Trendslop_Report.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

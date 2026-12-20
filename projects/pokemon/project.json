@@ -1,0 +1,50 @@
+{
+  "id": "pokemon",
+  "order": 1,
+  "title": "Should I evolve it?",
+  "summary": "Turn a Pokémon evolution decision into a small, accessible web application.",
+  "category": "Introductory project",
+  "tools": [
+    "ChatGPT",
+    "GitHub Pages",
+    "Prompting"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Turn a Pokémon evolution decision into a small, accessible web application."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Used ChatGPT to develop the application and deployed it through a GitHub repository. The hand-in describes approximately 45 minutes of work, with much of the effort spent refining prompts and understanding the deployment structure."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The project turned a simple Pokémon evolution question into a shareable web application with publicly available source code. It established a practical route from an idea and AI-assisted development to a deployed website, providing a starting point for the later course projects."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "The case introduced the full process of building with AI: describing the intended behaviour, refining prompts and organizing the files needed for deployment. Generating code is only one part of producing a usable application; the result also needs to be checked and made accessible to others."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Pokémon App Hand-in",
+      "path": "assets/01_Pokémon App_Hand-in.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [
+    {
+      "label": "Open live app",
+      "url": "https://anna-0103.github.io/Pokemon-Evolution-App/"
+    },
+    {
+      "label": "View source",
+      "url": "https://github.com/Anna-0103/Pokemon-Evolution-App"
+    }
+  ],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

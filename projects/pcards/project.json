@@ -1,0 +1,50 @@
+{
+  "id": "pcards",
+  "order": 2,
+  "title": "Purchasing-card audit dashboard",
+  "summary": "Help an auditor screen purchasing-card transactions for potential control deviations.",
+  "category": "Business applications & analytics",
+  "tools": [
+    "SQL",
+    "Streamlit",
+    "Audit analytics"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Help an auditor screen purchasing-card transactions for potential control deviations."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Documented SQL tests for transaction patterns and submitted a dashboard for natural-language questions and description/vendor searches. The case uses course-supplied Oklahoma State University transaction data."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The completed dashboard lets auditors explore purchasing-card transactions through natural-language questions and targeted vendor or description searches. These searches help prioritize transactions for further review; they do not establish fraud."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "The case shows how AI-assisted search and an interactive dashboard can make transaction data easier to explore during an audit. Their value is in directing attention to purchases that need explanation, rather than deciding whether misconduct occurred. Supporting documents and business context remain necessary before drawing conclusions."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Analytics mindset case studies PCard assignment completed",
+      "path": "assets/01_Analytics_mindset_case_studies_PCard_assignment_completed.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [
+    {
+      "label": "Open live app",
+      "url": "https://pcard-audit-dashboard-v2-wdxlh9lhasfquvdhpy3rpl.streamlit.app/"
+    },
+    {
+      "label": "View source",
+      "url": "https://github.com/Anna-0103/PCard-Audit-Dashboard-V2"
+    }
+  ],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

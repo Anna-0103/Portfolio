@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wing Tsun customer-support workflow — case summary</title>
+<style>
+  :root {color-scheme:light;--ink:#492252;--paper:#F7F3ED;--accent:#A94E2F;}
+  * {box-sizing:border-box;}
+  body {margin:0;background:var(--paper);color:#302438;font:16px/1.65 system-ui,sans-serif;}
+  main {max-width:880px;margin:auto;padding:36px 24px 56px;}
+  header {padding:30px;border-radius:16px;background:var(--ink);color:var(--paper);}
+  header p {margin-bottom:0;}
+  .eyebrow {font-size:12px;letter-spacing:.13em;text-transform:uppercase;}
+  h1 {font-size:clamp(28px,5vw,39px);line-height:1.15;margin:12px 0;}
+  h2 {font-size:23px;line-height:1.3;margin:32px 0 12px;color:var(--ink);}
+  p,li {max-width:76ch;}
+  li {margin-bottom:8px;}
+  table {width:100%;border-collapse:collapse;background:#FFFCF7;}
+  th,td {padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid #D9CDDB;}
+  th {color:var(--ink);}
+  .note {padding:16px 20px;border-left:4px solid var(--accent);background:#FFFCF7;}
+  footer {margin-top:32px;font-size:13px;border-top:1px solid #D9CDDB;padding-top:16px;}
+  @media print {body {background:white;} main {padding:0;} header {background:white;color:var(--ink);padding:0;} h2 {break-after:avoid;} tr {break-inside:avoid;}}
+</style>
+</head>
+<body><main>
+<header>
+  <div class="eyebrow">AI in Accounting and Business · Workflows &amp; automation</div>
+  <h1>Wing Tsun customer-support assistant</h1>
+  <p>A knowledge-based workflow for answering beginner questions, correcting source material and keeping human control over changes and outgoing responses.</p>
+</header>
+<h2>The problem</h2>
+<p>A support assistant needs more than fluent answers: it must use the right information, recognize gaps and avoid repeating errors in its own knowledge base. This case uses beginner questions for a Wing Tsun school to explore those requirements in a repeatable support process.</p>
+<h2>How the workflow operates</h2>
+<ol>
+  <li><strong>Receive and track the question.</strong> Form responses are collected in a spreadsheet, with each question tracked to avoid duplicate replies.</li>
+  <li><strong>Match by meaning.</strong> The question is matched to one of ten designated knowledge-base entries. An ambiguous match needs clarification; an unsupported question receives an insufficient-information response.</li>
+  <li><strong>Check the source.</strong> A suspected error is shown with a proposed correction and a reason. The knowledge base changes only after approval, while the original version is preserved.</li>
+  <li><strong>Prepare and approve the response.</strong> The assistant drafts an answer supported by the corrected knowledge base. Sending requires a separate approval; approval of a source correction is not approval to send an email.</li>
+  <li><strong>Record the outcome.</strong> The workflow distinguishes a sent response from confirmed delivery or reading, and keeps a record of the question, source match and decision.</li>
+</ol>
+<h2>What was produced</h2>
+<p>The submission contains original and corrected versions of the ten-entry knowledge base, a change log, a question set, workflow instructions and a testing report. Five knowledge-base answers were corrected; the other answers and question headings were retained apart from formatting normalization.</p>
+<h2>Documented testing outcomes</h2>
+<table>
+  <thead><tr><th scope="col">Test group</th><th scope="col">Recorded outcome</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Initial question tests</th><td>11 recorded question-response tests: ten knowledge-base questions and one unmatched question. The unmatched question received an explicit explanation that the knowledge base did not contain sufficient information, rather than a speculative answer.</td></tr>
+    <tr><th scope="row">Professor question tests</th><td>10 recorded responses, one for each knowledge-base entry. Nine answer bodies matched the final knowledge base after whitespace normalization; the remaining answer conveyed the same guidance with headings and light rephrasing.</td></tr>
+    <tr><th scope="row">Combined scope</th><td>21 recorded question-response tests. A separate connection-test email is excluded from that count.</td></tr>
+    <tr><th scope="row">Source corrections</th><td>Five answers changed, with the original knowledge base retained as evaluation material and the corrected version used for the completed workflow.</td></tr>
+  </tbody>
+</table>
+<h2>What the case demonstrates</h2>
+<p>The workflow makes the difference between answering from a source and improving that source explicit. Question matching, an honest response to missing information and separate approval stages provide practical controls around AI-assisted customer communication.</p>
+<div class="note"><strong>Evidence and limits.</strong> These outcomes summarize the supplied testing report and workflow records; the portfolio review did not rerun the process or access the live inbox. The report records sent status, which does not establish delivery or reading. It also notes that individual historical approval messages were only partially auditable. This is a bounded test set, not evidence that every future answer will be correct.</div>
+<footer>Prepared as a portfolio summary from the supplied Wing Tsun workflow instructions and testing report. Contact details and message identifiers are not reproduced. This document describes the support process and does not provide martial-arts instruction.</footer>
+</main></body></html>

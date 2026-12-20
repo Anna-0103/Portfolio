@@ -1,0 +1,50 @@
+{
+  "id": "policies",
+  "order": 5,
+  "title": "Finding the right company policy",
+  "summary": "Compare ways to answer employee questions from a policy database.",
+  "category": "Business applications & analytics",
+  "tools": [
+    "Streamlit",
+    "Gemini API",
+    "Vector retrieval"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Compare ways to answer employee questions from a policy database."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Tested rules-based search, an LLM given the full policy database, and an LLM with vector retrieval on the same ten questions. The hand-in also documents a channel bot."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The project produced a policy-question application and a documented channel bot for accessing company guidance. In the comparison, giving the LLM the full policy database provided the most reliable answers, while vector retrieval reduced the amount of policy text sent to the model but introduced policy-selection errors. The outcome showed a practical trade-off between answer quality and retrieval efficiency for this dataset."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "A useful policy assistant must both select the relevant source and answer the question correctly. For this small database, the simpler full-database approach worked best in the test; adding retrieval did not automatically improve the experience. The limited evaluation supports a choice for this case, rather than a universal recommendation for every policy system."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "05 AI Policies Hand-in",
+      "path": "assets/01_05_AI_Policies_Hand-in.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [
+    {
+      "label": "Open live app",
+      "url": "https://policy-assistant-hq5dtehgwiutcdhuhfrappq.streamlit.app/"
+    },
+    {
+      "label": "View source",
+      "url": "https://github.com/Anna-0103/policy-assistant"
+    }
+  ],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

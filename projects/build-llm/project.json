@@ -1,0 +1,45 @@
+{
+  "id": "build-llm",
+  "order": 10,
+  "title": "Build an LLM",
+  "summary": "Explore the course task of building an LLM.",
+  "category": "Model development",
+  "tools": [
+    "LLMs",
+    "GitHub"
+  ],
+  "status": "Repository submission",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Explore the course task of building an LLM."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "The submitted hand-in points to a dedicated GitHub repository containing the project work."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The project produced a repository-based implementation for the Build an LLM course task. The source is the main output available to explore; the hand-in does not include an evaluation report establishing the model's capabilities."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "The case brings model development into the portfolio alongside applications that use existing AI services. Assessing the resulting model requires its training setup, evaluation tasks and observed outputs; the repository-link hand-in alone does not establish its performance."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Build An LLM",
+      "path": "assets/01_Build_An_LLM.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [
+    {
+      "label": "View source",
+      "url": "https://github.com/Anna-0103/Build-a-LLM"
+    }
+  ],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

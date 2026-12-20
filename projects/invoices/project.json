@@ -1,0 +1,45 @@
+{
+  "id": "invoices",
+  "order": 3,
+  "title": "Comparing invoice extraction methods",
+  "summary": "Compare the coverage and accuracy of four methods for extracting invoice line items.",
+  "category": "Workflows & automation",
+  "tools": [
+    "Python",
+    "Gemini API",
+    "Document extraction"
+  ],
+  "status": "Submitted case",
+  "featured": true,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Compare the coverage and accuracy of four methods for extracting invoice line items."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Compared a conventional extraction script with two LLM models and a refined accounting-aware prompt, using 50 invoices and 206 expected line items."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The comparison showed that LLM-based extraction handled the varied invoice layouts more completely than the conventional script. Refining the accounting instructions improved field accuracy, while switching to the stronger model did not improve exact-line accuracy in this test. The resulting comparison identifies where automation helps and where extracted data still needs review."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "Successful invoice automation needs both complete coverage and correct interpretation of descriptions, quantities and prices. The case showed the value of improving instructions and evaluating outputs against a reference, rather than assuming a stronger model will solve the problem. None of the tested methods removed the need to check the extracted data."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "invoice methods report",
+      "path": "assets/01_invoice_methods_report.pdf",
+      "preview": "assets/preview-01.png"
+    },
+    {
+      "label": "method comparison",
+      "path": "assets/02_method_comparison.csv"
+    }
+  ],
+  "links": [],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

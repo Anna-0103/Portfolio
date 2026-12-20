@@ -1,0 +1,48 @@
+{
+  "id": "workflows",
+  "order": 8,
+  "title": "Reusable analysis and support workflows",
+  "summary": "Build reusable workflows for monthly customer-review reporting and a Wing Tsun customer-support assistant.",
+  "category": "Workflows & automation",
+  "tools": [
+    "Reusable skills",
+    "HTML reporting",
+    "Knowledge bases"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "How can recurring reporting and customer questions be handled consistently without leaving every step to an open-ended AI prompt? This case develops two workflows: monthly customer-review analysis and beginner support for a Wing Tsun school."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "The reporting workflow combines fixed cleaning rules, numerical analysis and a consistent theme taxonomy to generate monthly HTML reports. The Wing Tsun assistant matches incoming questions to a ten-entry knowledge base, flags suspected errors for approval before correction, and prepares answers for a separate approval before sending. Questions outside the knowledge base receive an explicit insufficient-information response."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The reporting workflow produced consistent monthly reports that combine customer-review metrics with recurring themes and make incomplete reporting periods visible. The Wing Tsun workflow produced a corrected knowledge base and documented support responses, including an explicit refusal to invent an answer outside its sources. Together, the outputs demonstrate repeatable analysis and customer support with defined checks and approval stages."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "Both workflows show how reusable instructions can support consistent execution without handing every decision to the AI. Reporting needs stable analysis rules and honest treatment of incomplete data, while customer support needs source checks and separate approval of corrections and outgoing responses. These controls support reliability, but do not eliminate the need for review when inputs or questions change."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Wing Tsun support workflow — case summary",
+      "path": "assets/wing_tsun_case_summary.html"
+    },
+    {
+      "label": "2023-08",
+      "path": "assets/01_2023-08.html"
+    },
+    {
+      "label": "2023-09",
+      "path": "assets/02_2023-09.html"
+    }
+  ],
+  "links": [],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

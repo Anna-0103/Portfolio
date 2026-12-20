@@ -1,0 +1,70 @@
+{
+  "id": "valuation",
+  "order": 9,
+  "title": "Reviewing an acquisition valuation",
+  "summary": "Design a reusable case that connects diligence evidence to financial model revisions and an acquisition recommendation.",
+  "category": "Workflows & automation",
+  "tools": [
+    "Python",
+    "Excel",
+    "DCF valuation"
+  ],
+  "status": "Submitted case",
+  "featured": true,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Design a reusable case that connects diligence evidence to financial model revisions and an acquisition recommendation."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Built an LLM-assisted workflow for fictional targets Nordhaven Controls and Baltic Field Services. It produces initial and revised HTML valuation reports and revised Excel business plans."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The workflow connected diligence findings to revised business plans, recalculated valuations and an investment recommendation. For Nordhaven, the revised assumptions left little headroom above the asking price, leading to a recommendation to withhold approval pending further support. Applying the same process to Baltic demonstrated that the calculation and reporting workflow could be reused across similarly structured business plans."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "The case showed how AI-assisted automation can make a valuation review more consistent and traceable, from diligence evidence through model changes to the final recommendation. Reusing the workflow supports comparable analysis, but does not remove judgment about assumptions or the need to check the workbook and report. The resulting valuation remains conditional on the evidence and forecasts used."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "09_Build A Case · Learn to Review an Acquisiton Valuation",
+      "path": "assets/01_Learn to Review an Acquisiton Valuation.pdf",
+      "preview": "assets/preview-01.png"
+    },
+    {
+      "label": "Nordhaven · Nordhaven Working Solution",
+      "path": "assets/02_Nordhaven_Working_Solution.pdf",
+      "preview": "assets/preview-02.png"
+    },
+    {
+      "label": "Baltic · Baltic Initial Valuation Review",
+      "path": "assets/03_Baltic_Initial_Valuation_Review.html"
+    },
+    {
+      "label": "Baltic · Baltic Revised Valuation Review",
+      "path": "assets/04_Baltic_Revised_Valuation_Review.html"
+    },
+    {
+      "label": "Nordhaven · Initial Valuation Review",
+      "path": "assets/05_Initial_Valuation_Review.html"
+    },
+    {
+      "label": "Nordhaven · Revised Valuation Review",
+      "path": "assets/06_Revised_Valuation_Review.html"
+    },
+    {
+      "label": "Baltic · Baltic Revised Business Plan",
+      "path": "assets/07_Baltic_Revised_Business_Plan.xlsx"
+    },
+    {
+      "label": "Nordhaven · Revised Business Plan",
+      "path": "assets/08_Revised_Business_Plan.xlsx"
+    }
+  ],
+  "links": [],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

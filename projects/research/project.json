@@ -1,0 +1,41 @@
+{
+  "id": "research",
+  "order": 4,
+  "title": "Does fanciness predict profit?",
+  "summary": "Investigate whether a fanciness score is associated with company profit.",
+  "category": "Research",
+  "tools": [
+    "Python",
+    "Classification",
+    "OLS regression"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Investigate whether a fanciness score is associated with company profit."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Combined a classification workflow with a regression analysis. The submitted hand-in reports an ordinary least squares estimate for 81 observations."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The project combined AI-assisted classification with company data to investigate whether the assigned fanciness score was associated with profit. The regression suggested a positive relationship, but the evidence was too uncertain to support a clear association. The outcome was a documented research analysis rather than confirmation of the proposed relationship."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "AI-assisted classification can turn a qualitative characteristic into an input for analysis, but the resulting score still needs critical review. Statistical analysis then helps assess whether the proposed relationship is supported, rather than simply producing a persuasive result. Neither an uncertain association nor a positive estimate establishes causation."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Research Hand-in",
+      "path": "assets/01_Research_Hand-in.pdf",
+      "preview": "assets/preview-01.png"
+    }
+  ],
+  "links": [],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

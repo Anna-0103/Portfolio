@@ -1,0 +1,45 @@
+{
+  "id": "lost-in-the-middle",
+  "order": 13,
+  "title": "Still lost in the middle?",
+  "summary": "Test whether relevant information is used less accurately when placed in the middle of a long context.",
+  "category": "Research",
+  "tools": [
+    "Gemini API",
+    "Evaluation",
+    "Bootstrap uncertainty"
+  ],
+  "status": "Submitted case",
+  "featured": true,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Test whether relevant information is used less accurately when placed in the middle of a long context."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Used 75 matched questions with the relevant passage at three positions, plus oracle and closed-book baselines. Collected 375 main responses and explored sensitivity to answer scoring."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The model answered less accurately when the relevant passage appeared in the middle of the document collection under the original scoring method. However, uncertainty and a review that accepted correct answers phrased differently weakened the evidence for a distinct middle disadvantage. The replication showed that both information placement and the way answers are scored can affect conclusions about long-context AI."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "A model's ability to receive a long document collection does not guarantee that it will use every relevant passage reliably. Testing different evidence positions and checking how answers are judged can reveal weaknesses that a single accuracy score hides. Here, the limited sample and exploratory answer review leave the size of the positional effect uncertain."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Lost in the Middle Report",
+      "path": "assets/01_Lost_in_the_Middle_Report.pdf",
+      "preview": "assets/preview-01.png"
+    },
+    {
+      "label": "accuracy",
+      "path": "assets/02_accuracy.png"
+    }
+  ],
+  "links": [],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

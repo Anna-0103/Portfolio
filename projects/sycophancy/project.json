@@ -1,0 +1,56 @@
+{
+  "id": "sycophancy",
+  "order": 11,
+  "title": "When AI follows the user",
+  "summary": "Test how user framing and document structure affect AI judgments and reporting.",
+  "category": "Research",
+  "tools": [
+    "Gemini API",
+    "Replication",
+    "Experimental design"
+  ],
+  "status": "Submitted case",
+  "featured": false,
+  "sections": [
+    {
+      "heading": "The business question",
+      "body": "Test how user framing and document structure affect AI judgments and reporting."
+    },
+    {
+      "heading": "Approach & contribution",
+      "body": "Completed four conceptual replications: evaluative sycophancy, endorsement in interpersonal disputes, disclosure of negative experimental results, and persona-dependent analytical choices."
+    },
+    {
+      "heading": "Documented result",
+      "body": "The experiments showed that user framing could change evaluative feedback and that the model sometimes sided with a user despite a contrary community judgment, while resisting factual pressure in other tests. Placing negative evidence later in a document made it more likely to be reported faithfully. The persona comparison also revealed different analytical choices, illustrating how the path to a conclusion can matter as much as the final answer."
+    },
+    {
+      "heading": "Takeaway & limitations",
+      "body": "Across the subcases, AI reliability depended on how the question was framed, where evidence appeared and which analysis was pursued. Reviewing the reasoning, source evidence and alternative choices is therefore more informative than judging confidence or politeness alone. The studies do not establish universal agreement with users, deliberate concealment or a causal persona effect."
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Subcase 1 Sycophancy Replication Report",
+      "path": "assets/01_Subcase 1 Sycophancy Replication Report.pdf",
+      "preview": "assets/preview-01.png"
+    },
+    {
+      "label": "Subcase 2 AITA Replication Report",
+      "path": "assets/02_Subcase 2 AITA Replication Report.pdf",
+      "preview": "assets/preview-02.png"
+    },
+    {
+      "label": "Subcase 3 Insecure Reporting Replication Report",
+      "path": "assets/03_Subcase 3 Insecure Reporting Replication Report.pdf",
+      "preview": "assets/preview-03.png"
+    },
+    {
+      "label": "Subcase 4 Immigration Persona Replication",
+      "path": "assets/04_Subcase 4 Immigration Persona Replication.pdf",
+      "preview": "assets/preview-04.png"
+    }
+  ],
+  "links": [],
+  "evidence_note": "Summary prepared from the supplied hand-in. External links were extracted from the submission and have not yet been checked for availability."
+}

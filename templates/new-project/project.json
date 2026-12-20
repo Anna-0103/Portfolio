@@ -1,0 +1,18 @@
+{
+  "id": "my-next-case",
+  "order": 16,
+  "title": "My next project",
+  "summary": "Explain the business question in one sentence.",
+  "category": "Business applications & analytics",
+  "tools": ["Python", "Streamlit"],
+  "status": "In progress",
+  "featured": false,
+  "sections": [
+    {"heading": "The business question", "body": "Who is this for, and what problem does it address?"},
+    {"heading": "Approach & contribution", "body": "What did you build or analyze, and how did you use AI?"},
+    {"heading": "Documented result", "body": "Describe what you achieved and how you checked it."},
+    {"heading": "Takeaway & limitations", "body": "What did you learn, and what remains uncertain?"}
+  ],
+  "artifacts": [],
+  "links": []
+}
